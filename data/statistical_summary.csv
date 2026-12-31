@@ -1,0 +1,4 @@
+test,statistic,p_value
+Kruskal-Wallis cost per item by ICB,59.45,0.0
+Chi-square ICB x chapter (Cramer V),0.024,0.0
+Spearman items vs cost per item,-0.06,
